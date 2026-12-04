@@ -4,6 +4,15 @@
 [![Python ≥ 3.9](https://img.shields.io/badge/python-≥3.9-blue.svg)](https://www.python.org/)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20000268-blue)](https://doi.org/10.5281/zenodo.20000268)
 
+> **Status (December 2026).** This repository holds an earlier reference implementation of
+> SERI (v1.0.2, May 2026). The anchor-case values and event window used in the examples
+> below, the description of the tier thresholds as calibrated, and the archive size (n ≈ 150)
+> are superseded by the manuscript now submitted for publication (preprint:
+> https://doi.org/10.5281/zenodo.19925434), in which the tier thresholds are set a priori
+> and the archive comprises 145 events. Reproducibility package for that manuscript:
+> https://doi.org/10.5281/zenodo.20000268.
+
+
 Reference Python implementation of the **Spatial Effective Rainfall Index (SERI)** —
 an event-scale ecological-effectiveness metric for hyper-arid environments
 introduced in Selkh (2026).
@@ -22,11 +31,12 @@ Selkh, C. (2026). SERI — Spatial Effective Rainfall Index
 https://doi.org/10.5281/zenodo.20000268
 ```
 
-**Concept paper**
+**Associated manuscript**
 ```
-Selkh, C. (2026). A Century After De Martonne: Why Spatial Coherence
-is the Missing Dimension of Aridity in the Hyper-Arid Sahara.
-Earth-Science Reviews, in review.
+Selkh, C. (2026). Accounting for the spatial extent of rainfall events in
+hyper-arid drylands: the Spatial Effective Rainfall Index (SERI) and a first
+evaluation in the Algerian Sahara. Preprint, Zenodo.
+https://doi.org/10.5281/zenodo.19925434 (submitted for publication)
 ```
 
 A ready-to-paste BibTeX entry is provided in [`CITATION.cff`](CITATION.cff)
