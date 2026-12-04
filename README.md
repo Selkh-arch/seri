@@ -22,7 +22,7 @@ introduced in Selkh (2026).
 ## How to cite
 
 If you use SERI in your research, please cite **both** the software and
-the concept paper:
+the associated manuscript:
 
 **Software**
 ```
@@ -80,15 +80,15 @@ The index is operationally classified into **six tiers**, from
 ## Installation
 
 ```bash
-pip install seri
+pip install seri-index
 ```
 
 That's all you need for the core API. Optional extras:
 
 ```bash
-pip install "seri[plot]"        # add matplotlib for figures
-pip install "seri[earthengine]" # add the Google Earth Engine wrapper
-pip install "seri[all]"         # everything
+pip install "seri-index[plot]"        # add matplotlib for figures
+pip install "seri-index[earthengine]" # add the Google Earth Engine wrapper
+pip install "seri-index[all]"         # everything
 ```
 
 ### Windows: double-click launchers
