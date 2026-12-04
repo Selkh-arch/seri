@@ -6,7 +6,7 @@
 
 cff-version: 1.2.0
 title: "SERI — Spatial Effective Rainfall Index"
-message: "If you use this software, please cite both the software (this entry) and the concept paper (preferred-citation)."
+message: "If you use this software, please cite both the software (this entry) and the associated manuscript (preferred-citation)."
 type: software
 authors:
   - family-names: "Selkh"
@@ -51,13 +51,13 @@ identifiers:
 # to the underlying scientific article rather than the software when
 # the user wants the "main" reference for the work.
 preferred-citation:
-  type: article
-  title: "A Century After De Martonne: Why Spatial Coherence is the Missing Dimension of Aridity in the Hyper-Arid Sahara"
+  type: generic
+  title: "Accounting for the spatial extent of rainfall events in hyper-arid drylands: the Spatial Effective Rainfall Index (SERI) and a first evaluation in the Algerian Sahara"
   authors:
     - family-names: "Selkh"
       given-names: "Chouaib"
       orcid: "https://orcid.org/0000-0002-1538-7135"
       affiliation: "Université Ahmed Draia d'Adrar, Algeria"
   year: 2026
-  journal: "Earth-Science Reviews"
-  notes: "in review"
+  doi: "10.5281/zenodo.19925434"
+  notes: "Preprint (Zenodo); manuscript submitted for publication."
