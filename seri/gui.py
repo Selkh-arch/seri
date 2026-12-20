@@ -103,7 +103,7 @@ def main() -> int:
     ).pack(anchor="w")
     ttk.Label(
         header,
-        text="Selkh (2026) - Earth-Science Reviews, in review",
+        text="Selkh (2026) - preprint, doi:10.5281/zenodo.19925434",
         foreground="#555",
     ).pack(anchor="w")
 
