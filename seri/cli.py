@@ -4,7 +4,7 @@ seri.cli
 
 Command-line interface for the SERI package.
 
-After ``pip install seri`` (or ``pip install -e .`` from the repo), the
+After ``pip install seri-index`` (or ``pip install -e .`` from the repo), the
 console script ``seri`` becomes available on PATH:
 
 .. code-block:: bash
@@ -127,10 +127,12 @@ def _cmd_info(args: argparse.Namespace) -> int:
     print("  Selkh, C. (2026). SERI - Spatial Effective Rainfall Index")
     print("  [Computer software]. Zenodo. doi:10.5281/zenodo.20000268")
     print()
-    print("Cite the concept paper:")
-    print("  Selkh, C. (2026). A Century After De Martonne: Why Spatial")
-    print("  Coherence is the Missing Dimension of Aridity in the")
-    print("  Hyper-Arid Sahara. Earth-Science Reviews, in review.")
+    print("Cite the associated manuscript (preprint):")
+    print("  Selkh, C. (2026). Accounting for the spatial extent")
+    print("  of rainfall events in hyper-arid drylands: the Spatial")
+    print("  Effective Rainfall Index (SERI) and a first evaluation")
+    print("  in the Algerian Sahara. Preprint, Zenodo.")
+    print("  doi:10.5281/zenodo.19925434")
     return 0
 
 
