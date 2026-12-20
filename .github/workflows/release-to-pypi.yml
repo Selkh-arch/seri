@@ -3,7 +3,7 @@ name: release-to-pypi
 # Publishes the package to PyPI when a GitHub Release is published.
 # Uses PyPI Trusted Publishing (OIDC) — no API token/secret required.
 # ONE-TIME PyPI SETUP (see README): on https://pypi.org, add a Trusted
-# Publisher to the "seri" project with:
+# Publisher to the "seri-index" project with:
 #   Owner: Selkh-arch   Repository: seri
 #   Workflow filename: release-to-pypi.yml   Environment: pypi
 
@@ -35,7 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: pypi
-      url: https://pypi.org/p/seri
+      url: https://pypi.org/p/seri-index
     permissions:
       id-token: write          # REQUIRED for Trusted Publishing
     steps:
