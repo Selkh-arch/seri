@@ -126,7 +126,9 @@ seri info         # version and citation info
 
 ## Quick start
 
-Reproduce the **Abadla 2015** anchor case from the manuscript (§ 5.1):
+Illustrative single-event example, using the **Abadla 2015** anchor-case
+values of the earlier implementation (superseded; see the status note at
+the top of this page):
 
 ```python
 import seri
@@ -179,7 +181,7 @@ For a complete walk-through with figures, see
 These thresholds are calibrated for the Algerian Sahara transect
 El Bayadh – Béchar/Abadla – Timimoun-North. Transfer to other hyper-arid
 systems (Atacama, Namib, Karakum, Rub' al-Khali) requires regional
-re-calibration of the coefficients (see manuscript § 6.2).
+re-calibration of the coefficients.
 
 ---
 
@@ -207,9 +209,9 @@ print(result)
 
 > ⚠️ The current GPM IMERG V07 release is known to under-detect Saharan
 > rainfall events (Sun *et al.* 2018; Dezfuli 2017). For the Abadla
-> anchor case specifically, the manuscript anchors the diachronic
-> analysis on a deterministic 1 596 km² AOI rather than per-call IMERG
-> re-detection (manuscript § 5.6).
+> anchor case specifically, the earlier implementation anchored the
+> diachronic analysis on a deterministic 1 596 km² AOI rather than
+> per-call IMERG re-detection.
 
 ---
 
