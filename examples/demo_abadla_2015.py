@@ -6,9 +6,10 @@ Run with::
 
     python examples/demo_abadla_2015.py
 
-This script reproduces the headline numerical result of the SERI concept
-paper (Selkh 2026, Earth-Science Reviews, in review) and exercises the
-main features of the public API.
+This script runs an illustrative single-event example from an earlier
+version of the SERI work (it does not reproduce the values of the
+associated manuscript; preprint doi:10.5281/zenodo.19925434) and
+exercises the main features of the public API.
 
 Expected output (key line):
 
