@@ -21,14 +21,15 @@ SERIResult(value=2352..., tier=PERENNIAL, ...)
 How to cite
 -----------
 If you use SERI in your research, please cite both the software and
-the concept paper:
+the associated manuscript:
 
     Selkh, C. (2026). SERI - Spatial Effective Rainfall Index
     [Computer software]. Zenodo. doi:10.5281/zenodo.20000268
 
-    Selkh, C. (2026). A Century After De Martonne: Why Spatial Coherence
-    is the Missing Dimension of Aridity in the Hyper-Arid Sahara.
-    Earth-Science Reviews, in review.
+    Selkh, C. (2026). Accounting for the spatial extent of rainfall events
+    in hyper-arid drylands: the Spatial Effective Rainfall Index (SERI) and
+    a first evaluation in the Algerian Sahara. Preprint, Zenodo.
+    doi:10.5281/zenodo.19925434
 
 License
 -------
@@ -50,7 +51,7 @@ from .coefficients import (
     resolve_substrate_coefficient,
 )
 
-__version__ = "1.0.2"
+__version__ = "1.0.3"
 
 __all__ = [
     # core
