@@ -20,9 +20,10 @@ where
 
 Reference
 ---------
-Selkh, C. (2026). A Century After De Martonne: Why Spatial Coherence
-is the Missing Dimension of Aridity in the Hyper-Arid Sahara.
-Earth-Science Reviews, in review.
+Selkh, C. (2026). Accounting for the spatial extent of rainfall events
+in hyper-arid drylands: the Spatial Effective Rainfall Index (SERI) and
+a first evaluation in the Algerian Sahara. Preprint, Zenodo.
+doi:10.5281/zenodo.19925434
 """
 
 from __future__ import annotations
@@ -35,8 +36,7 @@ from .tiers import Tier, classify
 
 # Default value of the spatial exponent for the northern Algerian Sahara.
 # This is a working value pending formal empirical calibration on the
-# n ~ 150 event archive 2013-2024 (Selkh, in prep.). See manuscript v8.2,
-# section 4.2.
+# n ~ 150 event archive 2013-2024 (Selkh, in prep.).
 DEFAULT_ALPHA: float = 0.68
 
 # Inclusion threshold (mm/day) used by the area-detection pipeline.
@@ -152,7 +152,7 @@ def compute(
 
     Examples
     --------
-    Reproduce the Abadla 2015 anchor case (manuscript section 5.1):
+    Abadla 2015 anchor case of the earlier implementation (illustrative):
 
     >>> from seri import compute
     >>> r = compute(P=10.79, A=1624, season=2, substrate='mixed')
