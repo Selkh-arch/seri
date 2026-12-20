@@ -6,17 +6,34 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
-No change to the scientific formula, default coefficients, tier boundaries,
-or computed results.
+
+## [1.0.3] — 2026-12-20
+Maintenance release. No change to the scientific formula, default
+coefficients, tier boundaries, or computed results.
+
+### Changed
+- Corrected the citation of the associated manuscript in the README,
+  `CITATION.cff`, docstrings, command-line output (`seri info`), GUI,
+  examples and documentation: it is a preprint
+  (doi:10.5281/zenodo.19925434); an earlier mention of a journal review
+  was inaccurate.
+- README: added a status note stating that the example values are
+  superseded by the associated manuscript; installation instructions now
+  use the PyPI name `seri-index`.
+- Continuous integration: Python 3.9 removed from the test matrix (no
+  longer available on GitHub-hosted Ubuntu runners); ruff lint is now
+  non-blocking.
 
 ### Fixed
 - Web calculator: added the missing "microbial" label to the six-tier scale
   bar (the 100-500 SERI tier was previously unlabeled).
+- Release workflow: corrected the PyPI project link (`seri-index`).
 
 ## [1.0.2] — 2026-05-31
 Released on Zenodo — version DOI 10.5281/zenodo.20478949
 (software concept DOI 10.5281/zenodo.20000268). The package is cited via the
 concept DOI, which always resolves to the latest version.
+
 ## [1.0.1] — 2026-05-31
 
 Maintenance release: packaging, metadata, and continuous-integration fixes.
@@ -39,8 +56,8 @@ or any computed result; the 73 unit tests are unchanged and all pass.
 
 ## [1.0.0] — 2026-04-30
 
-First public release accompanying the SERI concept paper
-(Selkh, *Earth-Science Reviews*, in review).
+First public release accompanying an earlier version of the SERI
+manuscript (preprint, Zenodo: doi:10.5281/zenodo.19925434).
 
 ### Added
 - `seri.compute()` — single-event SERI calculation with input validation.
@@ -92,5 +109,7 @@ First public release accompanying the SERI concept paper
   transfer to other hyper-arid systems requires regional re-calibration
   (manuscript § 6.2).
 
+[1.0.3]: https://github.com/Selkh-arch/seri/releases/tag/v1.0.3
+[1.0.2]: https://github.com/Selkh-arch/seri/releases/tag/v1.0.2
 [1.0.1]: https://github.com/Selkh-arch/seri/releases/tag/v1.0.1
 [1.0.0]: https://github.com/Selkh-arch/seri/releases/tag/v1.0.0
